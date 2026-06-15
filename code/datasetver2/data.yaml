@@ -1,0 +1,7 @@
+path: D:/CountPIG/porkchop/code/dataset
+train: train/images
+test: test/images
+val: val/images
+
+nc: 1
+names: ['Pig']

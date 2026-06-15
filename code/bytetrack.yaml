@@ -1,0 +1,13 @@
+tracker_type: bytetrack
+
+track_high_thresh: 0.60   # สูงขึ้น → track เฉพาะที่มั่นใจ
+track_low_thresh: 0.15    # ตัด noise
+new_track_thresh: 0.65    # ป้องกัน track ขยะ
+
+match_thresh: 0.85        # match เข้มขึ้น
+
+track_buffer: 45          # ลด ghost track
+min_box_area: 10
+
+frame_rate: 30
+fuse_score: True

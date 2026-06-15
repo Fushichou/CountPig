@@ -1,0 +1,14 @@
+*.mp4
+share/
+Scripts/
+runs/
+models/
+model/
+Lib/
+Include/
+humannoie/
+eval_results/
+dataset/
+datasetv2?
+merged_dataset/
+*.pt
