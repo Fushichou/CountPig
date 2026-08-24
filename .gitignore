@@ -12,3 +12,12 @@ dataset/
 datasetv2?
 merged_dataset/
 *.pt
+.env
+code/.env
+image_cache/
+images_checkinzone/
+images_counterzone/
+images_waitingzone/
+labels/
+pyvenv.cfg
+all_extracted_images/

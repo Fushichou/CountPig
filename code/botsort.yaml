@@ -1,0 +1,33 @@
+# botsort_reid.yaml
+# BoT-SORT with appearance-based re-identification (ReID) turned on.
+#
+# model: auto reuses the YOLO detector's own internal features to build the
+# appearance embedding - no separate model, no second forward pass. This is
+# effectively free on modern ultralytics (>= 8.3.114). It only falls back to
+# downloading and running yolo26n-cls.pt separately if the detector doesn't
+# expose compatible native features (rare for a normal YOLO detect model) -
+# if you ever see a yolo26n-cls.pt download happen, that fallback triggered;
+# run `pip show ultralytics` and update if you're below 8.3.114.
+#
+# Point model: at your own file instead of auto if you want a dedicated ReID
+# encoder (more discriminative, extra forward pass): a YOLO classification
+# .pt (e.g. yolo26n-cls.pt), or an exported .onnx/.torchscript/.engine model.
+# A raw torchvision/timm checkpoint (e.g. a plain MobileNetV3-Large state
+# dict) will NOT load here as-is - it needs to be trained/exported through
+# Ultralytics or converted to one of those formats first.
+
+tracker_type: botsort
+
+track_high_thresh: 0.45
+track_low_thresh: 0.1
+new_track_thresh: 0.5
+track_buffer: 150
+match_thresh: 0.7
+fuse_score: True
+
+# BoT-SORT specific
+gmc_method: sparseOptFlow
+proximity_thresh: 0.5
+appearance_thresh: 0.25
+with_reid: False
+model: D:\CountPIG\porkchop\code\yolo26n.pt

@@ -1,6 +1,5 @@
-path: D:/CountPIG/porkchop/code/dataset
+path: /content/drive/MyDrive/DatasetPig
 train: train/images
-test: test/images
 val: val/images
 
 nc: 1

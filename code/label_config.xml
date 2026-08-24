@@ -1,0 +1,9 @@
+<View>
+  <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="true"/>
+  <View>
+    <Filter name="filter" toName="label" minlength="0"/>
+    <RectangleLabels name="label" toName="image">
+      <Label value="Pig" background="#46ff2e"/>
+    </RectangleLabels>
+  </View>
+</View>
